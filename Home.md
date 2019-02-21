@@ -1,0 +1,5 @@
+-  This is a multithreaded thread scheduling system simulated for a simple flight reservation system. 
+-  It is written using the POSIX API.
+-  We have customer threads which deliver the seat requests for the users to system threads. System threads are handles by the operating system. (A system thread is created for each customer thread.)
+-  Threads communicate with each other via mutex locks, so that a seat in operation (being reserved) can not be reserved by another user. 
+-  The code includes a lot of good commenting, so it's totally understandable without this wiki haha.
